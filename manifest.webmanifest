@@ -1,0 +1,20 @@
+{
+  "name": "English Lab — английский для работы и жизни",
+  "short_name": "English Lab",
+  "description": "Два курса английского: электрика, продажи и переговоры · швейное производство и дизайн одежды. 12 месяцев: словарь, грамматика, диалоги, аудирование, тесты и экзамены. Работает офлайн.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0f1f",
+  "theme_color": "#0a0f1f",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
